@@ -1,0 +1,89 @@
+{
+  "Navbar": {
+    "home": "Accueil",
+    "shop": "Boutique",
+    "about": "À propos",
+    "contact": "Contact",
+    "searchPlaceholder": "Rechercher des produits",
+    "cart": "Panier",
+    "login": "Connexion",
+    "plus": "plus"
+  },
+  "Banner": {
+    "text": "Obtenez 30 % de réduction sur votre première commande !",
+    "claimOffer": "Profiter de l'offre",
+    "couponCopied": "Coupon copié dans le presse-papiers !"
+  },
+  "Hero": {
+    "news": "NOUVEAUTÉ",
+    "freeShipping": "Livraison gratuite pour les commandes supérieures à 50 $ !",
+    "title": "Des gadgets que vous allez adorer. Des prix en qui vous pouvez avoir confiance.",
+    "startsFrom": "À partir de",
+    "learnMore": "EN SAVOIR PLUS",
+    "bestProducts": "Meilleurs produits",
+    "discounts": "20 % de réduction",
+    "viewMore": "Voir plus"
+  },
+  "Products": {
+    "latestProducts": "Derniers produits",
+    "bestSelling": "Meilleures ventes",
+    "showingProducts": "Affichage de {count} sur {total} produits",
+    "viewMore": "Voir plus",
+    "allProducts": "Tous les produits",
+    "loadingShop": "Chargement de la boutique..."
+  },
+  "Newsletter": {
+    "title": "Rejoindre la newsletter",
+    "description": "Abonnez-vous pour recevoir des offres exclusives, des nouveautés et des mises à jour directement dans votre boîte mail chaque semaine.",
+    "emailPlaceholder": "Entrez votre adresse e-mail",
+    "getUpdates": "Recevoir les actualités"
+  },
+  "OurSpecs": {
+    "title": "Nos spécifications",
+    "description": "Nous offrons un service et une commodité de premier ordre pour garantir une expérience d'achat fluide, sécurisée et sans tracas.",
+    "freeShipping": {
+      "title": "Livraison gratuite",
+      "description": "Profitez d'une livraison rapide et gratuite sur chaque commande, sans conditions."
+    },
+    "easyReturn": {
+      "title": "Retour facile sous 7 jours",
+      "description": "Vous avez changé d'avis ? Pas de souci. Retournez tout article sous 7 jours."
+    },
+    "support": {
+      "title": "Support client 24h/24",
+      "description": "Nous sommes là pour vous. Obtenez une aide experte avec notre support client."
+    }
+  },
+  "Categories": {
+    "Headphones": "Casques",
+    "Speakers": "Enceintes",
+    "Watch": "Montres",
+    "Earbuds": "Écouteurs",
+    "Mouse": "Souris",
+    "Decoration": "Décoration"
+  },
+  "Footer": {
+    "description": "Bienvenue sur VMP-store, votre destination ultime pour les gadgets les plus récents et les plus intelligents. Des smartphones aux montres connectées en passant par les accessoires essentiels, nous vous proposons le meilleur de l'innovation — le tout au même endroit.",
+    "products": "PRODUITS",
+    "website": "SITE WEB ?",
+    "contactSection": "CONTACT",
+    "earphones": "Écouteurs",
+    "headphones": "Casques",
+    "smartphones": "Smartphones",
+    "laptops": "Ordinateurs portables",
+    "home": "Accueil",
+    "privacyPolicy": "Politique de confidentialité",
+    "becomePlusMember": "Devenir membre Plus",
+    "createYourStore": "Créer votre boutique",
+    "copyright": "Copyright 2025 © VMP-store Tous droits réservés."
+  },
+  "Cart": {
+    "myCart": "Mon panier",
+    "itemsInCart": "articles dans votre panier",
+    "addMore": "Ajouter plus",
+    "emptyCart": "Votre panier est vide"
+  },
+  "LanguageSwitcher": {
+    "label": "Langue"
+  }
+}

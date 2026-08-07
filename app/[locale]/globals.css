@@ -9,11 +9,24 @@
             transform: translateX(-50%);
         }
     }
+
+    @keyframes marqueeScrollRtl {
+        0% {
+            transform: translateX(0%);
+        }
+        100% {
+            transform: translateX(50%);
+        }
+    }
 }
 
 @layer base {
     button {
         cursor: pointer;
+    }
+
+    [dir="rtl"] .rtl-flip {
+        transform: scaleX(-1);
     }
 }
 

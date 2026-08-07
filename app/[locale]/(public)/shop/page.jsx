@@ -2,15 +2,17 @@
 import { Suspense } from "react"
 import ProductCard from "@/components/ProductCard"
 import { MoveLeftIcon } from "lucide-react"
-import { useRouter, useSearchParams } from "next/navigation"
+import { useRouter } from "@/i18n/routing"
+import { useSearchParams } from "next/navigation"
 import { useSelector } from "react-redux"
+import { useTranslations } from "next-intl"
 
  function ShopContent() {
 
-    // get query params ?search=abc
     const searchParams = useSearchParams()
     const search = searchParams.get('search')
     const router = useRouter()
+    const t = useTranslations('Products')
 
     const products = useSelector(state => state.product.list)
 
@@ -23,7 +25,7 @@ import { useSelector } from "react-redux"
     return (
         <div className="min-h-[70vh] mx-6">
             <div className=" max-w-7xl mx-auto">
-                <h1 onClick={() => router.push('/shop')} className="text-2xl text-slate-500 my-6 flex items-center gap-2 cursor-pointer"> {search && <MoveLeftIcon size={20} />}  All <span className="text-slate-700 font-medium">Products</span></h1>
+                <h1 onClick={() => router.push('/shop')} className="text-2xl text-slate-500 my-6 flex items-center gap-2 cursor-pointer"> {search && <MoveLeftIcon size={20} className="rtl-flip" />}  {t('allProducts')}</h1>
                 <div className="grid grid-cols-2 sm:flex flex-wrap gap-6 xl:gap-12 mx-auto mb-32">
                     {filteredProducts.map((product) => <ProductCard key={product.id} product={product} />)}
                 </div>
@@ -34,8 +36,10 @@ import { useSelector } from "react-redux"
 
 
 export default function Shop() {
+  const t = useTranslations('Products');
+
   return (
-    <Suspense fallback={<div>Loading shop...</div>}>
+    <Suspense fallback={<div>{t('loadingShop')}</div>}>
       <ShopContent />
     </Suspense>
   );

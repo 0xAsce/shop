@@ -1,0 +1,89 @@
+{
+  "Navbar": {
+    "home": "الرئيسية",
+    "shop": "المتجر",
+    "about": "من نحن",
+    "contact": "اتصل بنا",
+    "searchPlaceholder": "ابحث عن المنتجات",
+    "cart": "السلة",
+    "login": "تسجيل الدخول",
+    "plus": "بلس"
+  },
+  "Banner": {
+    "text": "احصل على خصم 30٪ على طلبك الأول!",
+    "claimOffer": "احصل على العرض",
+    "couponCopied": "تم نسخ القسيمة!"
+  },
+  "Hero": {
+    "news": "جديد",
+    "freeShipping": "شحن مجاني للطلبات فوق 50 دولار!",
+    "title": "أجهزة ستحبها. أسعار تثق بها.",
+    "startsFrom": "يبدأ من",
+    "learnMore": "اعرف المزيد",
+    "bestProducts": "أفضل المنتجات",
+    "discounts": "خصم 20٪",
+    "viewMore": "عرض المزيد"
+  },
+  "Products": {
+    "latestProducts": "أحدث المنتجات",
+    "bestSelling": "الأكثر مبيعاً",
+    "showingProducts": "عرض {count} من {total} منتج",
+    "viewMore": "عرض المزيد",
+    "allProducts": "جميع المنتجات",
+    "loadingShop": "جاري تحميل المتجر..."
+  },
+  "Newsletter": {
+    "title": "انضم إلى النشرة الإخبارية",
+    "description": "اشترك للحصول على عروض حصرية ومنتجات جديدة وتحديثات أسبوعية مباشرة في بريدك.",
+    "emailPlaceholder": "أدخل بريدك الإلكتروني",
+    "getUpdates": "احصل على التحديثات"
+  },
+  "OurSpecs": {
+    "title": "مميزاتنا",
+    "description": "نقدم خدمة وراحة من الدرجة الأولى لضمان تجربة تسوق سلسة وآمنة وخالية من المتاعب.",
+    "freeShipping": {
+      "title": "شحن مجاني",
+      "description": "استمتع بتوصيل سريع ومجاني لكل طلب بدون شروط."
+    },
+    "easyReturn": {
+      "title": "إرجاع سهل خلال 7 أيام",
+      "description": "غيّرت رأيك؟ لا مشكلة. أعد أي منتج خلال 7 أيام."
+    },
+    "support": {
+      "title": "دعم العملاء على مدار الساعة",
+      "description": "نحن هنا من أجلك. احصل على مساعدة متخصصة من فريق الدعم."
+    }
+  },
+  "Categories": {
+    "Headphones": "سماعات الرأس",
+    "Speakers": "مكبرات الصوت",
+    "Watch": "ساعات",
+    "Earbuds": "سماعات أذن",
+    "Mouse": "فأرة",
+    "Decoration": "ديكور"
+  },
+  "Footer": {
+    "description": "مرحباً بك في VMP-store، وجهتك المثالية لأحدث وأذكى الأجهزة. من الهواتف الذكية والساعات إلى الإكسسوارات الأساسية، نقدم لك أفضل ما في الابتكار — كل ذلك في مكان واحد.",
+    "products": "المنتجات",
+    "website": "الموقع",
+    "contactSection": "تواصل معنا",
+    "earphones": "سماعات أذن",
+    "headphones": "سماعات رأس",
+    "smartphones": "هواتف ذكية",
+    "laptops": "حواسيب محمولة",
+    "home": "الرئيسية",
+    "privacyPolicy": "سياسة الخصوصية",
+    "becomePlusMember": "كن عضواً بلس",
+    "createYourStore": "أنشئ متجرك",
+    "copyright": "حقوق النشر 2025 © VMP-store جميع الحقوق محفوظة."
+  },
+  "Cart": {
+    "myCart": "سلتي",
+    "itemsInCart": "منتجات في سلتك",
+    "addMore": "أضف المزيد",
+    "emptyCart": "سلتك فارغة"
+  },
+  "LanguageSwitcher": {
+    "label": "اللغة"
+  }
+}

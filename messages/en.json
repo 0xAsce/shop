@@ -1,0 +1,89 @@
+{
+  "Navbar": {
+    "home": "Home",
+    "shop": "Shop",
+    "about": "About",
+    "contact": "Contact",
+    "searchPlaceholder": "Search products",
+    "cart": "Cart",
+    "login": "Login",
+    "plus": "plus"
+  },
+  "Banner": {
+    "text": "Get 30% OFF on Your First Order!",
+    "claimOffer": "Claim Offer",
+    "couponCopied": "Coupon copied to clipboard!"
+  },
+  "Hero": {
+    "news": "NEWS",
+    "freeShipping": "Free Shipping on Orders Above $50!",
+    "title": "Gadgets you'll love. Prices you'll trust.",
+    "startsFrom": "Starts from",
+    "learnMore": "LEARN MORE",
+    "bestProducts": "Best products",
+    "discounts": "20% discounts",
+    "viewMore": "View more"
+  },
+  "Products": {
+    "latestProducts": "Latest Products",
+    "bestSelling": "Best Selling",
+    "showingProducts": "Showing {count} of {total} products",
+    "viewMore": "View more",
+    "allProducts": "All Products",
+    "loadingShop": "Loading shop..."
+  },
+  "Newsletter": {
+    "title": "Join Newsletter",
+    "description": "Subscribe to get exclusive deals, new arrivals, and insider updates delivered straight to your inbox every week.",
+    "emailPlaceholder": "Enter your email address",
+    "getUpdates": "Get Updates"
+  },
+  "OurSpecs": {
+    "title": "Our Specifications",
+    "description": "We offer top-tier service and convenience to ensure your shopping experience is smooth, secure and completely hassle-free.",
+    "freeShipping": {
+      "title": "Free Shipping",
+      "description": "Enjoy fast, free delivery on every order no conditions, just reliable doorstep."
+    },
+    "easyReturn": {
+      "title": "7 Days easy Return",
+      "description": "Change your mind? No worries. Return any item within 7 days."
+    },
+    "support": {
+      "title": "24/7 Customer Support",
+      "description": "We're here for you. Get expert help with our customer support."
+    }
+  },
+  "Categories": {
+    "Headphones": "Headphones",
+    "Speakers": "Speakers",
+    "Watch": "Watch",
+    "Earbuds": "Earbuds",
+    "Mouse": "Mouse",
+    "Decoration": "Decoration"
+  },
+  "Footer": {
+    "description": "Welcome to VMP-store, your ultimate destination for the latest and smartest gadgets. From smartphones and smartwatches to essential accessories, we bring you the best in innovation — all in one place.",
+    "products": "PRODUCTS",
+    "website": "WEBSITE?",
+    "contactSection": "CONTACT",
+    "earphones": "Earphones",
+    "headphones": "Headphones",
+    "smartphones": "Smartphones",
+    "laptops": "Laptops",
+    "home": "Home",
+    "privacyPolicy": "Privacy Policy",
+    "becomePlusMember": "Become Plus Member",
+    "createYourStore": "Create Your Store",
+    "copyright": "Copyright 2025 © VMP-store All Right Reserved."
+  },
+  "Cart": {
+    "myCart": "My Cart",
+    "itemsInCart": "items in your cart",
+    "addMore": "Add more",
+    "emptyCart": "Your cart is empty"
+  },
+  "LanguageSwitcher": {
+    "label": "Language"
+  }
+}
