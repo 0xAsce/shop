@@ -1,8 +1,8 @@
 import StoreLayout from "@/components/store/StoreLayout";
 
 export const metadata = {
-    title: "GoCart. - Store Dashboard",
-    description: "GoCart. - Store Dashboard",
+    title: "VMP store. - Store Dashboard",
+    description: "VMP store. - Store Dashboard",
 };
 
 export default function RootAdminLayout({ children }) {
